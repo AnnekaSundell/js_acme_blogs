@@ -1,3 +1,5 @@
+[![Netlify Status](https://api.netlify.com/api/v1/badges/29d52d72-48f6-4404-9793-ba7df8f8c24c/deploy-status)](https://app.netlify.com/projects/js-acme-blogs-fqc4/deploys)
+
 # Acme Blogs
 
 
